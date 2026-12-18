@@ -11,4 +11,14 @@ Converted model files used by the **Vanish Cam** test builds. These are conversi
 - **Quality check:** on the Mac, the fp16 Core ML version matches PyTorch to 0.16 percent mean difference; the 6-bit version differs from fp16 by about 2.6 percent on one step of random input, and through a full 20-step fill it is slightly softer than the full-size model.
 - **File:** `MoebiusUNet-6bit-ios16.mlpackage.zip`, 167,935,686 bytes, SHA-256 `1c71accdeebb7719d1481a176621d6309d881b60d67ba8839c7fedbfdfa63086` (in the release assets, not in git).
 
+### The same package as three loose files (for a phone, which cannot unzip a folder)
+
+Put them back as `MoebiusUNet.mlpackage/Manifest.json`, `MoebiusUNet.mlpackage/Data/com.apple.CoreML/model.mlmodel` and `MoebiusUNet.mlpackage/Data/com.apple.CoreML/weights/weight.bin`.
+
+| Release file | Bytes | SHA-256 |
+|---|---|---|
+| `Manifest.json` | 617 | `193f81b55f1963382aac8015136f1ff2773c68389bd9e1802d8d672d7ff852eb` |
+| `model.mlmodel` | 1,169,337 | `75f9170805e1b2dab96ffd2828917ae996cbbd8d763df40eea0e7a8aed946c5a` |
+| `weight.bin` | 170,109,376 | `7afc66b428503b9a3a8f8719f95eed8679d5c745fc05b90b2d87522c4567d30d` |
+
 No rights are claimed in the models. They are the work of their authors. Use is subject to the licence above. The Vanish Cam app downloads this file only in its test builds, to measure speed on a phone.
