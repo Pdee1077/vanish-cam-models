@@ -1,0 +1,4 @@
+Moebius
+Copyright 2026 hustvl (HUST Vision Lab). Licensed under the HUSTVL License 1.0.
+Official source: https://huggingface.co/hustvl/Moebius
+Files here are format conversions (Core ML, 6-bit weights) of the `pretrained` weights.
