@@ -21,4 +21,14 @@ Put them back as `MoebiusUNet.mlpackage/Manifest.json`, `MoebiusUNet.mlpackage/D
 | `model.mlmodel` | 1,169,337 | `75f9170805e1b2dab96ffd2828917ae996cbbd8d763df40eea0e7a8aed946c5a` |
 | `weight.bin` | 170,109,376 | `7afc66b428503b9a3a8f8719f95eed8679d5c745fc05b90b2d87522c4567d30d` |
 
+### Version 0.2: 8-bit weights (closer to the original)
+
+The same UNet with 8-bit weights, one scale per channel (`linear_quantize_weights`, symmetric), 16-bit maths, float32 output. Against the full 32-bit model on a made-up input it drifts 0.9, 1.5 and 4.0 percent at steps t=981, 501 and 21; the 6-bit file above drifts 3.5, 6.5 and 20 percent. Release `v0.2-moebius-8bit`, three loose files, put back together the same way:
+
+| Release file | Bytes | SHA-256 |
+|---|---|---|
+| `Manifest.json` | 617 | `606ad78917ce07b64b7d8114f41b0f5de614bedf598257f41fd067b5aacd461f` |
+| `model.mlmodel` | 1,191,313 | `0bad92dfb336eaa3aa941bfef86f6123e49eea52be2e7f3d88f7ce24a0038ed4` |
+| `weight.bin` | 227,060,864 | `8e6d7260c87cf8feefaa13409be6e74e6bef389be98d3f9fc1375181f7a12f4a` |
+
 No rights are claimed in the models. They are the work of their authors. Use is subject to the licence above. The Vanish Cam app downloads this file only in its test builds, to measure speed on a phone.
